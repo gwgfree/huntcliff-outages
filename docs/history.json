@@ -1,3 +1,19 @@
 {
-  "_lastChecked": "2026-12-07T04:40:58.213016+00:00"
+  "_lastChecked": "2026-12-07T16:24:17.981353+00:00",
+  "kvmnEx|zaO-None": {
+    "cause": "Unknown",
+    "county": "Fulton",
+    "customers": 4,
+    "estRestore": "2026-12-07T17:15:00Z",
+    "firstSeen": "2026-12-07T16:24:17.981353+00:00",
+    "id": "kvmnEx|zaO-None",
+    "lastSeen": "2026-12-07T16:24:17.981353+00:00",
+    "lat": 33.9903,
+    "lon": -84.35677,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-07T16:24:17.981353+00:00",
+    "status": "Active",
+    "utility": "Georgia Power"
+  }
 }
